@@ -4,6 +4,12 @@
 
 I approach technology with the curiosity of a researcher and the practical mindset of a first responder. My background spans cancer research, emergency medicine, and data-processing operations. Today, I use AI-assisted development to explore ideas, build working prototypes, and solve real problems.
 
+## Featured operational project — Out of the Box
+
+**Out of the Box** is an AI-assisted workflow design and prototype inspired by my experience in item-processing operations. I identified an opportunity to move spreadsheet-driven work into a more structured application, with a design that includes workload assignment, run-status tracking, timestamped audit records, confirmation tracking, and supervisor visibility.
+
+The project reflects how I approach problems: identify a real operational need, learn the technology required, and translate the idea into a testable software prototype. The repository is private and a work in progress; the demonstration is intended for fictional data and is not connected to production banking systems.
+
 ## Selected projects
 
 | Project | What it explores |
@@ -12,8 +18,6 @@ I approach technology with the curiosity of a researcher and the practical minds
 | [Saint Index](https://github.com/wr3never/Saint-index) | News aggregation, rule-based significance scoring, deduplication, and a personalized research watchlist using Next.js, React, and Supabase. |
 | [WR3N Mythic+ Dashboard](https://github.com/wr3never/wr3n-mythic-plus-dashboard) | Third-party API integration, personalized analytics, gear planning, and interactive practice tools. |
 | [Arms Warrior Companion](https://github.com/wr3never/buttholwink-mythic-plus-dashboard) | A specialization-specific dashboard with interactive training, scoring, and progression guidance. |
-
-I also develop workflow automation and operational dashboard prototypes, with an emphasis on making complex processes easier to understand and use.
 
 ## Background
 
