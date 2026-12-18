@@ -13,7 +13,17 @@ I approach technology with the curiosity of a researcher and the practical minds
 | Out of the Box *(private)* | AI-assisted item-processing workflow prototype for structured assignments, status tracking, audit trails, and supervisor oversight. |
 | [Saint Index](https://github.com/wr3never/Saint-index) | News aggregation, rule-based significance scoring, deduplication, and a personalized research watchlist using Next.js, React, and Supabase. |
 | [WR3N Mythic+ Dashboard](https://github.com/wr3never/wr3n-mythic-plus-dashboard) | Third-party API integration, personalized analytics, gear planning, and interactive practice tools. |
-| [Arms Warrior Companion](https://github.com/wr3never/buttholwink-mythic-plus-dashboard) | A specialization-specific dashboard with interactive training, scoring, and progression guidance. |
+| Arms Warrior Companion | A specialization-specific dashboard prototype with interactive training, scoring, progression guidance, and game API integration. |
+
+## Smaller builds & experiments
+
+| Project | What I built or explored |
+| --- | --- |
+| Wren AI Desk Assistant | Repurposed an older iPhone as a voice-enabled AI assistant with animated interface, conversation history, speech features, Gemini API integration, and a Vercel backend. |
+| Bank Mailbox Router | PowerShell and Outlook automation using an Excel lookup, rule-based email categorization, and an unmatched-message review queue. Tested local routing; cloud automation remained a pilot. |
+| Mini Empire: Squishy Tycoon | Roblox Studio/Luau game prototype with collectible inventory, rarity, 3D models, production interactions, and continuously rotating displays. |
+| Little Hop | Early C++ and raylib game experiment: configured the compiler and library, built a working window, rendering and game loop, and explored movement and collecting mechanics. |
+| One-page Web Experiment | Deployed a mobile-friendly prototype with a progress visualization and sharing controls using Vercel; payment and database integrations were not implemented. |
 
 ## Background
 
