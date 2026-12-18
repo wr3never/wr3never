@@ -9,6 +9,7 @@ I approach technology with the curiosity of a researcher and the practical minds
 | Project | What it explores |
 | --- | --- |
 | [SaintBench](https://github.com/wr3never/saintbench-science) | Scientific evidence reasoning pilot designed for Grok, with 24 original evaluation items, deterministic citation scoring, uncertainty metrics, and reproducible offline tests. |
+| Saint Cortex *(private)* | AI-assisted project journal with a neural-inspired animated interface, searchable milestone history, secure owner authentication and PostgreSQL row-level security. Built with vanilla JavaScript, Vercel and Supabase. |
 | Out of the Box *(private)* | AI-assisted item-processing workflow prototype for structured assignments, status tracking, audit trails, and supervisor oversight. |
 | [Saint Index](https://github.com/wr3never/Saint-index) | News aggregation, rule-based significance scoring, deduplication, and a personalized research watchlist using Next.js, React, and Supabase. |
 | [WR3N Mythic+ Dashboard](https://github.com/wr3never/wr3n-mythic-plus-dashboard) | Third-party API integration, personalized analytics, gear planning, and interactive practice tools. |
