@@ -1,16 +1,28 @@
-## Hi there 👋
+# Katherine Saint Hedges
 
-<!--
-**wr3never/wr3never** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Science · Applied AI · Software & workflow design**
 
-Here are some ideas to get you started:
+I approach technology with the curiosity of a researcher and the practical mindset of a first responder. My background spans cancer research, emergency medicine, and data-processing operations. Today, I use AI-assisted development to explore ideas, build working prototypes, and solve real problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected projects
+
+| Project | What it explores |
+| --- | --- |
+| [Saint Index](https://github.com/wr3never/Saint-index) | News aggregation, rule-based significance scoring, deduplication, and a personalized research watchlist using Next.js, React, and Supabase. |
+| [WR3N Mythic+ Dashboard](https://github.com/wr3never/wr3n-mythic-plus-dashboard) | Third-party API integration, personalized analytics, gear planning, and interactive practice tools. |
+| [Arms Warrior Companion](https://github.com/wr3never/buttholwink-mythic-plus-dashboard) | A specialization-specific dashboard with interactive training, scoring, and progression guidance. |
+
+I also develop workflow automation and operational dashboard prototypes, with an emphasis on making complex processes easier to understand and use.
+
+## Background
+
+- **Research:** Research intern in the Beck Biochemistry Laboratory at Wichita State University at age 17, gaining hands-on experience with PCR and gene editing in metastatic cancer research.
+- **Academic recognition:** Dean’s Award in Mathematics and Science from Kansas State University.
+- **Emergency medicine:** Advanced EMT and firefighter experience, bringing a disciplined approach to problem-solving under pressure.
+- **Operations:** Item Processing Specialist, with an interest in improving data workflows and reducing repetitive manual work.
+
+## What I'm building toward
+
+I'm interested in applied AI, human–AI collaboration, automation, data integration, and tools that connect scientific curiosity with practical impact. I enjoy learning unfamiliar systems and turning ideas into something testable.
+
+**Open to opportunities in AI, research-adjacent technology, and applied software development.**
