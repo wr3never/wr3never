@@ -15,6 +15,8 @@ I approach technology with the curiosity of a researcher and the practical minds
 | [WR3N Mythic+ Dashboard](https://github.com/wr3never/wr3n-mythic-plus-dashboard) | Third-party API integration, personalized analytics, gear planning, and interactive practice tools. |
 | Arms Warrior Companion | A specialization-specific dashboard prototype with interactive training, scoring, progression guidance, and game API integration. |
 
+| [Crystal GO](https://crystal-go.vercel.app) | Mobile-first adventure companion for Pokémon GO with automatically refreshed game feeds, event planning, city discovery, personalized weather artwork, and on-device collection tools. Built with Next.js, TypeScript, and Vercel. Source is private. |
+
 ## Smaller builds & experiments
 
 | Project | What I built or explored |
